@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest – Online Library Shelf UI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="library-container">
+        <nav class="sidebar">
+            <h2 class="logo">BookNest 📚</h2>
+            <ul class="categories-list">
+                <li><a href="#">Fiction</a></li>
+                <li><a href="#">Non-Fiction</a></li>
+                <li><a href="#">Self-Help</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">History</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+
+            <section class="hero-banner">
+                <div class="banner-content">
+                    <h1>Welcome Back to Your Shelf!</h1>
+                    <p>Current Reads: **The Martian** by Andy Weir (20% Complete)</p>
+                </div>
+            </section>
+
+            <section class="books-grid-section">
+                <h2>Browse Your Collection</h2>
+                <div class="books-grid">
+                    <article class="book-card">
+                        <img src="https://m.media-amazon.com/images/I/91pySFftptL.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">The Great Gatsby</h3>
+                            <p class="author">F. Scott Fitzgerald</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Fiction</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="book-card">
+                        <img src="https://m.media-amazon.com/images/I/71YaLkq7vwL._SL1500_.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Jaya: An Illustrated Retelling of the Mahābhārata</h3>
+                            <p class="author">Devdutt Pattanaik</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Mythology / Retelling</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="book-card">
+                        <img src="https://m.media-amazon.com/images/I/91CExBt2f0L._SY342_.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">The Palace of Illusions</h3>
+                            <p class="author">Chitra Banerjee Divakaruni</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Mythological Fiction (from Draupadi’s POV)</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="book-card">
+                        <img src="https://m.media-amazon.com/images/I/71i5QlcHBAL._SL1500_.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Ajaya: Roll of Dice</h3>
+                            <p class="author">Anand Neelakantan</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Mythological Fiction (Kaurava-perspective)</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="recommended-reads">
+                <h2>Recommended Reads</h2>
+
+                <div class="books-grid">
+                    <article class="book-card">
+                        <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1656638127i/61375258.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Pride and Prejudice</h3>
+                            <p class="author">Jane Austen</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Fiction</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.mzKHZ0FAfh3u3T8hpXdHdwHaKe?rs=1&pid=ImgDetMain&o=7&rm=3" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Atomic Habits</h3>
+                            <p class="author">James Clear</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Self-Help</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <img src="https://images.computerhistory.org/blog-media/innovators-cover-art.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">The Innovators</h3>
+                            <p class="author">Walter Isaacson</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Tech</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <img src="https://m.media-amazon.com/images/I/81CbkQ0s8yL._SL1500_.jpg" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Say Nothing</h3>
+                            <p class="author">Patrick Radden Keefe</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">History</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <img src="https://images.pangobooks.com/images/dc433e7d-50f3-4acb-bf0c-f15766e080c5?width=800&quality=85&crop=1:1" class="cover-placeholder" role="img" aria-label="Book cover placeholder for The Great Gatsby" />
+
+                        <div class="card-details">
+                            <h3 class="book-title">Thinking, Fast and Slow</h3>
+                            <p class="author">Daniel Kahneman</p>
+                            <div class="rating-container">
+                                <span class="genre-tag">Non-Fiction</span>
+                                <div class="star-rating">
+                                    <span class="star filled" title="5 Stars"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star filled"><i class="fas fa-star"></i></span>
+                                    <span class="star empty"><i class="far fa-star"></i></span>
+                                </div>
+                                <div class="rating-popup">A timeless classic (4/5 stars)</div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

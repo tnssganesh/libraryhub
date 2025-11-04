@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+/* Color Palette: Warm, Woody Tones */
+:root {
+    --color-wood-dark: #6F4E37;
+    /* Brown */
+    --color-wood-medium: #A08365;
+    --color-beige: #F5F5DC;
+    /* Beige */
+    --color-cream: #FFFDD0;
+    /* Cream */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-accent-gold: #FFD700;
+    /* For stars */
+}
+
+/* Global Reset and Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-beige);
+    color: var(--color-text-dark);
+    min-height: 100vh;
+}
+
+/* Main Layout Structure (Using Grid) */
+.library-container {
+    display: grid;
+    /* Two columns: Sidebar (250px) and Main Content (rest of space) */
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+
+/* 1. Sidebar Navigation */
+.sidebar {
+    background-color: var(--color-wood-dark);
+    color: var(--color-text-light);
+    padding: 20px;
+}
+
+.logo {
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    color: var(--color-cream);
+}
+
+.categories-list {
+    list-style: none;
+}
+
+.categories-list a {
+    display: block;
+    color: var(--color-cream);
+    text-decoration: none;
+    padding: 10px 0;
+    font-size: 1.1rem;
+    transition: background-color 0.2s;
+}
+
+.categories-list a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Main Content Area */
+.main-content {
+    padding: 30px;
+}
+
+/* 2. Hero Banner Section */
+.hero-banner {
+    background: var(--color-wood-medium);
+    /* Placeholder background */
+    color: var(--color-text-light);
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    /* Simulating a book cover in the background */
+    background-image: url('placeholder-reading-image.jpg');
+    /* Placeholder image */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    /* Overlay for text readability */
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, .3);
+}
+
+/* 3. Books Grid Section */
+.books-grid {
+    display: grid;
+    /* Mobile-friendly Grid: columns adjust based on screen width */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.book-card {
+    background-color: var(--color-cream);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cover-placeholder {
+    width: 100%;
+    height: 350px;
+    /* Aspect ratio for a book cover */
+    background-color: var(--color-wood-dark);
+    border: 5px solid var(--color-beige);
+    /* Image frame */
+}
+
+.card-details {
+    padding: 15px;
+}
+
+.book-title {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.author {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Star Rating (CSS Stars) */
+.rating-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    /* For the popup */
+}
+
+.star-rating {
+    color: var(--color-accent-gold);
+}
+
+.star.filled {
+    color: var(--color-accent-gold);
+}
+
+.star.empty {
+    color: #ccc;
+}
+
+.genre-tag {
+    background-color: var(--color-wood-medium);
+    color: var(--color-text-light);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+/* Hover Popup for Ratings */
+.rating-popup {
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    background-color: var(--color-wood-dark);
+    color: var(--color-text-light);
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.book-card:hover .rating-popup {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 4. Recommended Reads (Horizontal Scroll List) */
+.horizontal-scroll-list {
+    display: flex;
+    overflow-x: auto;
+    /* Enables horizontal scrolling */
+    gap: 20px;
+    padding: 20px 0;
+    /* Optional: Hide scrollbar in some browsers, but keep functionality */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.horizontal-scroll-list::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.scroll-card {
+    flex: 0 0 150px;
+    /* Fixed width for scroll items */
+    background-color: var(--color-wood-medium);
+    color: var(--color-text-light);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Media Query for Mobile-Friendly Layout */
+@media (max-width: 800px) {
+    .library-container {
+        /* Stack the sidebar and main content vertically on small screens */
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        /* Make the sidebar a full-width header-like element */
+        width: 100%;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 0;
+        text-align: center;
+    }
+
+    .categories-list {
+        display: none;
+        /* Hide categories for simplicity on very small screens, or use a dropdown */
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
